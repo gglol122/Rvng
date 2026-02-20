@@ -1,0 +1,21 @@
+{
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^24.0.0",
+    "@rollup/plugin-node-resolve": "^15.0.1",
+    "@rollup/wasm-node": "^4.57.1",
+    "@swc/wasm": "^1.15.11",
+    "esbuild": "^0.16.15",
+    "rollup": "npm:@rollup/wasm-node@^4.57.1",
+    "rollup-plugin-esbuild": "^5.0.0",
+    "vendetta-types": "^2.4.20"
+  },
+  "dependencies": {
+    "@swc/core": "^1.15.11",
+    "@swc/helpers": "^0.5.18",
+    "plugin-tools": "link:node_modules/@vendetta/plugin-tools"
+  }
+}

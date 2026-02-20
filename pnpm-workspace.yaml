@@ -1,0 +1,9 @@
+packages:
+  - plugins/*
+
+onlyBuiltDependencies:
+  - '@swc/core'
+  - esbuild
+
+overrides:
+  plugin-tools: link:node_modules/@vendetta/plugin-tools
